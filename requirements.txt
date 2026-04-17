@@ -1,0 +1,8 @@
+google-generativeai
+python-dotenv
+pillow
+fastapi
+uvicorn
+pydantic
+python-multipart
+requests

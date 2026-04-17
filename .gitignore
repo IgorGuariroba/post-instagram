@@ -1,0 +1,8 @@
+__pycache__/
+venv/
+.env
+.idea/
+.next/
+node_modules/
+assets/generated/
+*.pyc
